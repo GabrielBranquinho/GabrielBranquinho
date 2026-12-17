@@ -8,6 +8,10 @@ Técnico industrial no Rio de Janeiro — química, manutenção mecânica, sold
 
 **[projetos-muse](https://github.com/GabrielBranquinho/projetos-muse)** — biblioteca pública de 10 projetos reais construídos com um agente de IA, cada um com uma `SKILL.md` autossuficiente para baixar e reproduzir adaptado à sua realidade.
 
+## Contato / Contact
+Trabalho e networking: [LinkedIn](https://www.linkedin.com/in/gabriel-angelo-branquinho)
+Work and networking: [LinkedIn](https://www.linkedin.com/in/gabriel-angelo-branquinho)
+
 ## Apoie / Support — código de convite do Muse: `59FREV`
 
 Os tokens financiam novas automações, a manutenção dos projetos e meu estudo. Se for entrar no Muse, resgate o código nas Configurações em até 48 horas após criar a conta: ganhamos 1 bilhão de tokens cada, nos termos da tela de convite, sem custo para você. https://muse.ai/join — código gratuito, nunca pague por um.
