@@ -6,9 +6,9 @@ Técnico industrial no Rio de Janeiro — química, manutenção mecânica, sold
 
 ## Projeto principal / Main project
 
-**[projetos-muse](https://github.com/GabrielBranquinho/projetos-muse)** — biblioteca pública de 25 projetos reais construídos com um agente de IA, cada um com uma `SKILL.md` autossuficiente para baixar e reproduzir adaptado à sua realidade, mais uma SKILL-COMPLETA com 41 skills em um único arquivo.
+**[projetos-muse](https://github.com/GabrielBranquinho/projetos-muse)** — biblioteca pública de 24 projetos ativos (mais 1 pasta-ponte) construídos com um agente de IA, cada um com uma `SKILL.md` autossuficiente para baixar e reproduzir adaptado à sua realidade, mais uma SKILL-COMPLETA com 27 entradas integrais e apêndice das 13 pontes em um único arquivo.
 
-*[projetos-muse](https://github.com/GabrielBranquinho/projetos-muse) — a public library of 25 real projects built with an AI agent, each with a self-contained `SKILL.md` to download and reproduce adapted to your reality, plus a SKILL-COMPLETA with 41 skills in a single file.*
+*[projetos-muse](https://github.com/GabrielBranquinho/projetos-muse) — a public library of 24 active projects (plus 1 bridge folder) built with an AI agent, each with a self-contained `SKILL.md` to download and reproduce adapted to your reality, plus a SKILL-COMPLETA with 27 full entries and a 13-bridge appendix in a single file.*
 
 ## Contato / Contact
 Trabalho e networking: [LinkedIn](https://www.linkedin.com/in/gabriel-angelo-branquinho)
